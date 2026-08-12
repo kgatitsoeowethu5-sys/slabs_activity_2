@@ -1,2 +1,1 @@
-![My processed flowchart](age_check.drawio.png)
-:
+![My processed flowchart](age_check.drawio.PNG):
