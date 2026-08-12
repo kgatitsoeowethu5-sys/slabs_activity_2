@@ -1,0 +1,13 @@
+ BEGIN 
+
+     INPUT entered_age
+     IF entered_age is = to correct_age THEN
+     DISPLAY "Welcome to southern labs!"
+
+       ELSE
+        DISPLAY "Access Denied"
+
+  END
+
+![My processed flowchart](age_check.drawio.png)
+
