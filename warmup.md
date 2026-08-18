@@ -1,1 +1,1 @@
-![My processed flowchart](AGE_CHECK.JPG)
+![My processed flowchart](AGE_CHECK.jpg)
